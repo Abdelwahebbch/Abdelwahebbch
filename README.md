@@ -1,43 +1,57 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e30f3,100:e21e80&height=210&section=header&text=Abdelwaheb%20Bouchahwa&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Mobile%20and%20AI&descSize=18&descAlignY=56" width="100%" alt="Abdelwaheb Bouchahwa, Software Developer, Mobile and AI" />
-</p>
-
-<p align="center">
-  I build cross-platform mobile apps with <b>Flutter</b>, and the backends and AI features behind them.<br>
-  Computer Science graduate based in Sfax, Tunisia.
-</p>
-
-<p align="center">
-  <a href="https://abdelwaheb.tn"><img src="https://img.shields.io/badge/Portfolio-1e30f3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abdelwaheb/"><img src="https://img.shields.io/badge/LinkedIn-8027ba?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.fsg.pfe"><img src="https://img.shields.io/badge/Codingo_on_Google_Play-e21e80?style=for-the-badge&logo=googleplay&logoColor=white" alt="Codingo on Google Play" /></a>
-</p>
-
-## Featured projects
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Codingo](https://github.com/Abdelwahebbch/Codingo)** | A gamified AI tutor that teaches software engineering through missions: debugging, completing code and writing tests. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.fsg.pfe). | Flutter, Appwrite, Firebase, LLM |
-| **[WahatApp واحات](https://github.com/Abdelwahebbch/university_restaurant_administration_app)** | University restaurant management: prepaid meal cards, QR meals and live queues, with a student app and an admin app. | Flutter, Spring Boot, PostgreSQL |
-| **[NAYZEK-X](https://github.com/Abdelwahebbch/discord-music-bot)** | A Discord music bot you can talk to in your own words. It plays, queues and remembers the conversation. | Python, Lavalink, Gemini |
-
-## Tech stack
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,java,spring,cs,python,firebase,appwrite,postgres,docker,git&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=flutter,dart,java,spring,cs,python,firebase,appwrite,postgres,docker,git&theme=light" alt="Flutter, Dart, Java, Spring, C#, Python, Firebase, Appwrite, PostgreSQL, Docker, Git" />
-  </picture>
-</p>
-
-## Contributions
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdelwahebbch/Abdelwahebbch/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Abdelwahebbch/Abdelwahebbch/output/github-snake.svg" width="100%" alt="Snake eating my GitHub contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Abdelwaheb Bouchahwa. Mobile apps, from the screen to the server." />
 </picture>
 
-<p align="center">
-  <a href="https://github.com/Abdelwahebbch?tab=followers"><img src="https://img.shields.io/github/followers/Abdelwahebbch?label=Followers&style=flat-square&color=1e30f3" alt="GitHub followers" /></a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=abdelwahebbch&right_color=%23e21e80" alt="Profile visitors" />
-</p>
+I'm a software developer and Computer Science graduate in Sfax, Tunisia. I work mostly in Flutter, and I also build the APIs and AI features my apps rely on.
+
+**[Portfolio](https://abdelwaheb.tn)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/abdelwaheb/)** &nbsp;·&nbsp; **[All repositories](https://github.com/Abdelwahebbch?tab=repositories)**
+
+## Apps
+
+<table>
+  <tr>
+    <td width="112" align="center"><img src="assets/codingo.png" width="80" alt="Codingo icon" /></td>
+    <td>
+      <b>Codingo</b><br>
+      Learn software engineering by playing. An AI tutor sets missions where you debug, complete and test code.<br>
+      <sub>Flutter · Appwrite · Firebase · LLM</sub><br>
+      <a href="https://play.google.com/store/apps/details?id=com.fsg.pfe"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/Abdelwahebbch/Codingo">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center"><img src="assets/wahatapp.png" width="80" alt="WahatApp icon" /></td>
+    <td>
+      <b>WahatApp واحات</b><br>
+      Runs a university restaurant. Students pay with a prepaid card or QR code and follow the queue live, and staff manage it all from an admin app.<br>
+      <sub>Flutter · Spring Boot · PostgreSQL · Docker</sub><br>
+      <a href="https://github.com/Abdelwahebbch/university_restaurant_administration_app">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center"><img src="assets/nayzek-x.png" width="80" alt="NAYZEK-X icon" /></td>
+    <td>
+      <b>NAYZEK-X</b><br>
+      A Discord music bot you talk to normally. Ask for "another one by him" and it knows who you mean.<br>
+      <sub>Python · Lavalink · Gemini</sub><br>
+      <a href="https://github.com/Abdelwahebbch/discord-music-bot">Code</a>
+    </td>
+  </tr>
+</table>
+
+## What I use
+
+**Mobile:** Flutter, Dart<br>
+**Backend:** Java, Spring Boot, C#, Python, PostgreSQL<br>
+**Cloud and tools:** Firebase, Appwrite, Docker, Git
+
+## My year in code
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <img src="assets/snake-light.svg" width="100%" alt="Animated snake eating my GitHub contribution calendar" />
+</picture>
+
+<br>
+
+<img src="https://img.shields.io/github/followers/Abdelwahebbch?label=followers&style=flat&color=f7901e&labelColor=1b2a4e" alt="GitHub followers" /> <img src="https://visitor-badge.laobi.icu/badge?page_id=abdelwahebbch&left_color=%231b2a4e&right_color=%23f7901e" alt="Profile visitors" />
