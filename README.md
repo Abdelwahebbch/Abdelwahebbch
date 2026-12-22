@@ -41,9 +41,9 @@ I'm a software developer and Computer Science graduate in Sfax, Tunisia. I work 
     <td width="112" align="center"><img src="assets/7anouty.png" width="80" alt="7anouty icon" /></td>
     <td>
       <b>7anouty</b><br>
-      Helps Tunisian shop owners run their business: scan barcodes, track stock, send invoices and keep customer credit in one place.<br>
+      Helps Tunisian shop owners run their business: scan barcodes, track stock and create invoices from a phone.<br>
       <sub>Flutter · Next.js</sub><br>
-      <i>Coming soon</i>
+      <a href="https://play.google.com/store/apps/details?id=com.hanout.app"><b>Google Play</b></a>
     </td>
   </tr>
 </table>
