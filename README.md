@@ -37,11 +37,20 @@ I'm a software developer and Computer Science graduate in Sfax, Tunisia. I work 
       <a href="https://github.com/Abdelwahebbch/discord-music-bot">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="112" align="center"><img src="assets/7anouty.png" width="80" alt="7anouty icon" /></td>
+    <td>
+      <b>7anouty</b><br>
+      Helps Tunisian shop owners run their business: scan barcodes, track stock, send invoices and keep customer credit in one place.<br>
+      <sub>Flutter · Next.js</sub><br>
+      <i>Coming soon</i>
+    </td>
+  </tr>
 </table>
 
 ## What I use
 
-**Mobile:** Flutter, Dart<br>
+**Mobile and web:** Flutter, Dart, Next.js<br>
 **Backend:** Java, Spring Boot, C#, Python, PostgreSQL<br>
 **Cloud and tools:** Firebase, Appwrite, Docker, Git
 
